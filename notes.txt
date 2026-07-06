@@ -1,4 +1,4 @@
 My first Git project
-Learning Git
+Learning Git on main branch
 This line is from feature branch
 This line is from feature branch
